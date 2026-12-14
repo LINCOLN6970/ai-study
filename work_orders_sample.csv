@@ -1,0 +1,37 @@
+wo_id,date,equipment,system,part,fault_type,symptom,cause,fix,minutes
+WO-1001,2026-12-01,Fountain,Carbonation,Carbonator pump,No carbonation,Drinks come out flat,Carbonator pump motor weak,Replaced carbonator pump motor,75
+WO-1002,2026-12-01,Cooler,Refrigeration,Condenser coil,Not cooling,Cabinet temp at 52F,Condenser coil clogged with dust,Cleaned condenser coil,40
+WO-1003,2026-12-02,ABS 1,Syrup delivery,Syrup pump,No syrup,Cola valve pours soda water only,Pump diaphragm torn,Replaced syrup pump,50
+WO-1004,2026-12-02,CO2,Gas supply,Primary regulator,Low pressure,Gauge reads 60 psi,Regulator diaphragm worn,Replaced primary regulator,35
+WO-1005,2026-12-03,Fountain,Dispensing,Dispense valve,Leaking,Drips from nozzle after pour,Valve seal worn,Replaced valve seal kit,30
+WO-1006,2026-12-03,Freestyle,Dispensing,Touchscreen,No dispense,Screen frozen on startup,Software hang,Rebooted unit and updated software,45
+WO-1007,2026-12-04,Vending,Payment,Bill validator,No vend,Bills rejected,Dirty bill validator sensor,Cleaned bill validator,25
+WO-1008,2026-12-04,RO water,Water treatment,RO membrane,Low flow,Storage tank fills slowly,RO membrane fouled,Replaced RO membrane,60
+WO-1009,2026-12-05,Fountain,Carbonation,CO2 shutoff valve,No carbonation,Flat drinks on all valves,CO2 shutoff left closed,Opened CO2 valve and tested,15
+WO-1010,2026-12-05,Juice machine,Refrigeration,Fan motor,Not cooling,Juice warm at 48F,Evaporator fan motor failed,Replaced evaporator fan motor,55
+WO-1011,2026-12-06,Filtration,Water treatment,Filter cartridge,Low flow,Weak flow at all valves,Filter cartridges clogged,Replaced filter cartridges,30
+WO-1012,2026-12-07,ABS 2,Syrup delivery,BIB connector,Leaking,Syrup puddle under rack,Cracked BIB connector,Replaced BIB connector,20
+WO-1013,2026-12-07,Cooler,Refrigeration,Thermostat,Not cooling,Compressor never starts,Thermostat failed,Replaced thermostat,45
+WO-1014,2026-12-08,Fountain,Dispensing,Nozzle,Bad taste,Customer says drink tastes off,Nozzle and diffuser dirty,Cleaned nozzle and diffuser,20
+WO-1015,2026-12-08,CO2,Gas supply,CO2 line,Leaking,Tank empties in 2 days,Loose fitting at manifold,Tightened fitting and leak tested,30
+WO-1016,2026-12-09,Freestyle,Syrup delivery,Cartridge,No dispense,Brand shows unavailable,Cartridge not seated,Reseated cartridge,15
+WO-1017,2026-12-09,Vending,Dispensing,Spiral motor,No vend,Product stuck in row 4,Spiral motor jammed,Cleared jam and tested motor,30
+WO-1018,2026-12-10,Fountain,Carbonation,Carbonator pump,No carbonation,Flat drinks during rush,Pump relief valve stuck open,Replaced relief valve,50
+WO-1019,2026-12-10,Backroom,Syrup delivery,Syrup line,Leaking,Wet floor near BIB rack,Syrup line clamp loose,Replaced clamp,20
+WO-1020,2026-12-11,ABS 1,Syrup delivery,Gas line,No syrup,Diet valve pours water only,Gas line to pump kinked,Rerouted gas line,25
+WO-1021,2026-12-11,Fountain,Refrigeration,Cold plate,Warm drinks,Drinks not cold,Cold plate drain blocked,Cleared drain and refilled ice,35
+WO-1022,2026-12-12,Cooler,Refrigeration,Door gasket,Not cooling,Frost on back wall,Door gasket torn,Replaced door gasket,30
+WO-1023,2026-12-12,RO water,Water treatment,Booster pump,Low pressure,Water pressure 20 psi at fountain,Booster pump failed,Replaced booster pump,70
+WO-1024,2026-12-13,Juice machine,Dispensing,Dispense valve,Leaking,Juice drips after pour,Valve O-ring worn,Replaced O-ring,25
+WO-1025,2026-12-14,Fountain,Dispensing,Dispense valve,Bad taste,Drink too sweet,Brix ratio off,Adjusted brix ratio,20
+WO-1026,2026-12-14,Freestyle,Dispensing,Touchscreen,No dispense,Pour button does nothing,Loose ribbon cable,Reseated ribbon cable,40
+WO-1027,2026-12-15,CO2,Gas supply,CO2 tank,Low pressure,All drinks flat,CO2 tank nearly empty,Swapped CO2 tank,15
+WO-1028,2026-12-16,Vending,Refrigeration,Compressor,Not cooling,Products warm,Compressor start relay failed,Replaced start relay,60
+WO-1029,2026-12-16,Fountain,Carbonation,Check valve,No carbonation,Carbonator runs nonstop,Water inlet check valve leaking,Replaced check valve,55
+WO-1030,2026-12-17,ABS 2,Syrup delivery,Changeover valve,No syrup,Orange valve pours water,Changeover valve stuck,Replaced changeover valve,40
+WO-1031,2026-12-18,Filtration,Water treatment,Filter head,Leaking,Water spraying from filter head,Cracked filter head,Replaced filter head,45
+WO-1032,2026-12-18,Backroom,Water treatment,Water pressure regulator,Low pressure,Low water pressure on all fountains,Regulator set too low,Adjusted regulator to 50 psi,20
+WO-1033,2026-12-19,Fountain,Dispensing,Flow control,Low flow,Valve pours slowly,Flow control dirty,Cleaned flow control,25
+WO-1034,2026-12-20,Cooler,Electrical,Circuit breaker,No power,Lights and fan off,Breaker tripped,Reset breaker and checked load,20
+WO-1035,2026-12-21,Freestyle,Water treatment,Inlet strainer,Low flow,Weak pour on all brands,Inlet strainer clogged,Cleaned inlet strainer,30
+WO-1036,2026-12-22,Fountain,Carbonation,Carbonator pump,No carbonation,Flat and foamy drinks,Pump motor overheating,Replaced carbonator pump motor,80
