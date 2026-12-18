@@ -27,12 +27,12 @@ def read_work_orders(csv_path):
     return rows
 
 
-def print_counts(title, counter):
+def print_counts(title, counter, limit=None):
     """把一个 Counter 按次数从高到低打印出来。"""
     print()
     print(f"== {title} ==")
     # most_common() 会自动按次数从高到低排序
-    for name, count in counter.most_common():
+    for name, count in counter.most_common(limit):
         print(f"{count:3d}  {name}")
 
 
@@ -57,6 +57,7 @@ def main():
     by_fault = Counter()      # 按故障类型
     by_equipment = Counter()  # 按设备
     by_pair = Counter()       # 按"设备 / 故障类型"组合
+    by_part = Counter()       # 按零件统计
 
     for row in rows:
         equipment = row["equipment"]
@@ -64,11 +65,16 @@ def main():
         by_fault[fault] += 1          # 这个故障类型的次数加 1
         by_equipment[equipment] += 1
         by_pair[f"{equipment} / {fault}"] += 1
-
+        part = row["part"]  # 假设 CSV 里有一列叫 "part"
+        by_part[part] += 1  # 这个零件的次数加 1
     # 第 4 步：打印结果
     print_counts("By fault_type", by_fault)
     print_counts("By equipment", by_equipment)
     print_counts("By equipment / fault_type", by_pair)
+    print_counts("By part", by_part)  
+    print_counts("By part", by_part, limit=3)
+    print_counts("By fault_type (top 5)", by_fault, limit=5)
+
 
 
 # 只有直接运行这个文件时才执行 main()；
