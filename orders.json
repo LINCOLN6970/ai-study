@@ -1,0 +1,23 @@
+[
+  {
+    "wo_id": "WO-1001",
+    "equipment": "Fountain",
+    "part": "Carbonator pump",
+    "fault_type": "No carbonation",
+    "minutes": 75
+  },
+  {
+    "wo_id": "WO-1002",
+    "equipment": "Cooler",
+    "part": "Condenser fan",
+    "fault_type": "Not cooling",
+    "minutes": 50
+  },
+  {
+    "wo_id": "WO-1003",
+    "equipment": "Freestyle",
+    "part": "BIB connector",
+    "fault_type": "Flat drinks",
+    "minutes": 40
+  }
+]
