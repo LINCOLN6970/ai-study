@@ -1,0 +1,7 @@
+{
+  "wo_id": "WO-1001",
+  "equipment": "Fountain",
+  "part": "Carbonator pump",
+  "fault_type": "No carbonation",
+  "minutes": 75
+}
